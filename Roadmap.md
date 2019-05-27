@@ -17,3 +17,5 @@
 * Speed improvements
 * overall improvements
 * Improvements regarding class names and file/directory structure
+* JSON export/import for params(or some other format)
+* Parameter randomization
