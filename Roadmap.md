@@ -1,0 +1,16 @@
+## Roadmap
+
+### Next version
+* bug fixes
+* basic materials and material selection
+* UI classes refacroting
+* overall improvements and fixes
+
+### Future versions
+* More options for footprint layout
+* Custom footprint layouts
+* More options for generation
+* Improved materials
+* Speed improvements
+* overall improvements
+* Improvements regarding class names and file/directory structure
