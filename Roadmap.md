@@ -1,5 +1,3 @@
-## Roadmap
-
 ### Next version
 * bug fixes
 * basic materials and material selection
