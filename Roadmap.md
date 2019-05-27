@@ -1,5 +1,6 @@
 ### Todo
 * Create wiki pages with parameter descriptions
+* Example renders
 
 ### Next version
 * bug fixes
