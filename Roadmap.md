@@ -9,6 +9,7 @@
 * overall improvements and fixes
 
 ### Future versions
+* UI and parameter validation
 * More options for footprint layout
 * Custom footprint layouts
 * More options for generation
