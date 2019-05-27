@@ -2,6 +2,7 @@ This page contains a list of known issues, problems and bugs currently existing 
 If the issue you encountered is in this list, please refrain from opening new issues.
 
 ### Known issues
+* Sometimes, editing generated meshes causes blender to crash.
 * When using "FLAT" wall type, normals are not calculated correctly
 * Sometimes, there are faces missing when "SIMPLE" type is used for wall above
 * Normals for "CYCLOID" type are not calculated correctly
